@@ -34,96 +34,63 @@
     return '' +
 '<svg class="m-svg" viewBox="0 -14 220 214" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">' +
 '  <defs>' +
-'    <radialGradient id="mg-body-' + uid + '" cx="40%" cy="26%" r="85%">' +
-'      <stop offset="0%" stop-color="#CBB9FB"/>' +
-'      <stop offset="45%" stop-color="#9C79F0"/>' +
-'      <stop offset="100%" stop-color="#6D28D9"/>' +
-'    </radialGradient>' +
-'    <radialGradient id="mg-iris-' + uid + '" cx="35%" cy="30%" r="80%">' +
-'      <stop offset="0%" stop-color="#B7C6FF"/>' +
-'      <stop offset="40%" stop-color="#7285F5"/>' +
-'      <stop offset="100%" stop-color="#3D35B1"/>' +
+'    <radialGradient id="mg-body-' + uid + '" gradientUnits="userSpaceOnUse" cx="88" cy="58" r="150">' +
+'      <stop offset="0%" stop-color="#C9B6FC"/>' +
+'      <stop offset="45%" stop-color="#A78BFA"/>' +
+'      <stop offset="100%" stop-color="#7C4BEA"/>' +
 '    </radialGradient>' +
 '    <radialGradient id="mg-blush-' + uid + '" cx="50%" cy="50%" r="50%">' +
-'      <stop offset="0%" stop-color="#FBA3C0" stop-opacity="1"/>' +
-'      <stop offset="55%" stop-color="#FBA3C0" stop-opacity="0.55"/>' +
-'      <stop offset="100%" stop-color="#FBA3C0" stop-opacity="0"/>' +
+'      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.95"/>' +
+'      <stop offset="60%" stop-color="#F9A8D4" stop-opacity="0.5"/>' +
+'      <stop offset="100%" stop-color="#F9A8D4" stop-opacity="0"/>' +
 '    </radialGradient>' +
 '  </defs>' +
-'  <ellipse class="m-shadow" cx="110" cy="193" rx="52" ry="7.5" fill="#3B0764" opacity="0.14"/>' +
+'  <ellipse class="m-shadow" cx="110" cy="193" rx="54" ry="8" fill="#3B0764" opacity="0.14"/>' +
 '  <g class="m-root">' +
 '    <g class="m-body">' +
-'      <g class="m-arm m-arm-l" transform="translate(57,102)">' +
+'      <path class="m-blob" d="M110 30 C 153 30 178 62 178 104 C 178 151 148 186 110 186 C 72 186 42 151 42 104 C 42 62 67 30 110 30 Z" fill="url(#mg-body-' + uid + ')"/>' +
+'      <ellipse cx="85" cy="66" rx="23" ry="13" fill="#FFFFFF" opacity="0.22" transform="rotate(-26 85 66)"/>' +
+'      <circle cx="122" cy="47" r="5" fill="#FFFFFF" opacity="0.25"/>' +
+'      <ellipse class="m-belly" cx="110" cy="152" rx="30" ry="17" fill="#EDE9FE" opacity="0.75"/>' +
+'      <g class="m-arm m-arm-l">' +
 '        <g class="m-arm-inner">' +
-'          <path d="M0 0 C -9 -12 -19 -25 -27 -36" stroke="url(#mg-body-' + uid + ')" stroke-width="15" stroke-linecap="round" fill="none"/>' +
-'          <g transform="translate(-27,-40)">' +
-'            <circle cx="0" cy="-2" r="7.5" fill="url(#mg-body-' + uid + ')"/>' +
-'            <g stroke="#B49BF7" stroke-width="4.2" stroke-linecap="round">' +
-'              <path d="M-3.4 -6.9 L-6.9 -11.8"/>' +
-'              <path d="M-1.2 -7.9 L-2.5 -13.7"/>' +
-'              <path d="M1.1 -7.9 L2.3 -13.8"/>' +
-'              <path d="M3.4 -7 L6.7 -12"/>' +
-'              <path d="M5 2 L9.5 0"/>' +
-'            </g>' +
-'          </g>' +
+'          <path d="M62 112 C 50 118 40 127 33 139" stroke="url(#mg-body-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
 '        </g>' +
 '      </g>' +
-'      <g class="m-arm m-arm-r" transform="translate(163,102)">' +
+'      <g class="m-arm m-arm-r">' +
 '        <g class="m-arm-inner">' +
-'          <path d="M0 0 C 9 9 17 19 21 30" stroke="url(#mg-body-' + uid + ')" stroke-width="15" stroke-linecap="round" fill="none"/>' +
-'          <g transform="translate(21,32)">' +
-'            <ellipse cx="3" cy="-10" rx="3.8" ry="8" fill="#B49BF7"/>' +
-'            <circle cx="1" cy="2" r="8" fill="url(#mg-body-' + uid + ')"/>' +
-'          </g>' +
+'          <path d="M158 112 C 170 118 180 127 187 139" stroke="url(#mg-body-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
 '        </g>' +
 '      </g>' +
-'      <path class="m-blob" d="M110 26 C 152 26 177 58 177 100 C 177 148 149 184 110 184 C 71 184 43 148 43 100 C 43 58 68 26 110 26 Z" fill="url(#mg-body-' + uid + ')"/>' +
-'      <ellipse class="m-belly" cx="110" cy="150" rx="33" ry="19" fill="#E7DDFE" opacity="0.7"/>' +
-'      <path d="M99 170 C 97 178 96 183 95 188" stroke="#8B5CF6" stroke-width="13" stroke-linecap="round" fill="none"/>' +
-'      <path d="M121 170 C 123 178 124 183 125 188" stroke="#8B5CF6" stroke-width="13" stroke-linecap="round" fill="none"/>' +
-'      <ellipse cx="91" cy="190" rx="11.5" ry="6.8" fill="#6D28D9"/>' +
-'      <ellipse cx="129" cy="190" rx="11.5" ry="6.8" fill="#6D28D9"/>' +
-'      <path class="m-antenna" d="M112 27 C 112 15 117 8 127 4" stroke="#6D28D9" stroke-width="4.5" fill="none" stroke-linecap="round"/>' +
+'      <ellipse cx="88" cy="183" rx="16" ry="12" fill="url(#mg-body-' + uid + ')"/>' +
+'      <ellipse cx="132" cy="183" rx="16" ry="12" fill="url(#mg-body-' + uid + ')"/>' +
 '      <g class="m-leaf">' +
-'        <path d="M124 5 C 125 -6 136 -10 148 -5 C 145 5 134 10 124 5 Z" fill="#7ED09A"/>' +
-'        <path d="M128 3 C 133 0 139 -2 145 -3.5" stroke="#3FA45C" stroke-width="1.4" fill="none" stroke-linecap="round"/>' +
+'        <path d="M110 32 C 110 24 110 17 110 10" stroke="#4EA973" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+'        <path d="M110 14 C 104 5 93 3 86 8 C 88 16 100 20 110 14 Z" fill="#86EFAC"/>' +
+'        <path d="M110 14 C 116 5 127 3 134 8 C 132 16 120 20 110 14 Z" fill="#4ADE80"/>' +
+'        <path d="M90 8 C 97 9 104 11 109 13" stroke="#22A45D" stroke-width="1.5" fill="none" stroke-linecap="round"/>' +
+'        <path d="M130 8 C 123 9 116 11 111 13" stroke="#22A45D" stroke-width="1.5" fill="none" stroke-linecap="round"/>' +
 '      </g>' +
 '      <g class="m-face" transform="translate(110,94)">' +
-'        <path class="m-brow m-brow-l" d="M-36 -23 Q -23 -30 -10 -24" stroke="#4C3A8C" stroke-width="3.4" fill="none" stroke-linecap="round" opacity="0.92"/>' +
-'        <path class="m-brow m-brow-r" d="M10 -24 Q 23 -30 36 -23" stroke="#4C3A8C" stroke-width="3.4" fill="none" stroke-linecap="round" opacity="0.92"/>' +
 '        <g class="m-eyes">' +
-'          <g class="m-eye" transform="translate(-23,0)">' +
-'            <circle class="m-eye-white" r="14" fill="#FFFFFF"/>' +
-'            <circle class="m-iris" r="10.5" fill="url(#mg-iris-' + uid + ')"/>' +
-'            <circle class="m-pupil" r="6" fill="#1E1B4B"/>' +
-'            <circle class="m-shine" cx="-4" cy="-5" r="4" fill="#FFFFFF"/>' +
-'            <circle class="m-shine2" cx="3.5" cy="4" r="1.8" fill="#FFFFFF" opacity="0.85"/>' +
-'            <g class="m-lash" stroke="#2E1065" stroke-width="2" stroke-linecap="round">' +
-'              <path d="M-13.5 -3.6 L-19.3 -5.2"/>' +
-'              <path d="M-11.5 -8 L-16.4 -11.5"/>' +
-'              <path d="M-8 -11.5 L-11.2 -16"/>' +
-'            </g>' +
+'          <g class="m-eye" transform="translate(-25,0)">' +
+'            <ellipse class="m-eye-ball" rx="10" ry="12" fill="#2E1065"/>' +
+'            <circle class="m-shine" cx="-3" cy="-4.2" r="4" fill="#FFFFFF"/>' +
+'            <circle class="m-shine2" cx="3.6" cy="3.4" r="2" fill="#FFFFFF" opacity="0.85"/>' +
 '          </g>' +
-'          <g class="m-eye" transform="translate(23,0)">' +
-'            <circle class="m-eye-white" r="14" fill="#FFFFFF"/>' +
-'            <circle class="m-iris" r="10.5" fill="url(#mg-iris-' + uid + ')"/>' +
-'            <circle class="m-pupil" r="6" fill="#1E1B4B"/>' +
-'            <circle class="m-shine" cx="-4" cy="-5" r="4" fill="#FFFFFF"/>' +
-'            <circle class="m-shine2" cx="3.5" cy="4" r="1.8" fill="#FFFFFF" opacity="0.85"/>' +
-'            <g class="m-lash" stroke="#2E1065" stroke-width="2" stroke-linecap="round">' +
-'              <path d="M13.5 -3.6 L19.3 -5.2"/>' +
-'              <path d="M11.5 -8 L16.4 -11.5"/>' +
-'              <path d="M8 -11.5 L11.2 -16"/>' +
-'            </g>' +
+'          <g class="m-eye" transform="translate(25,0)">' +
+'            <ellipse class="m-eye-ball" rx="10" ry="12" fill="#2E1065"/>' +
+'            <circle class="m-shine" cx="-3" cy="-4.2" r="4" fill="#FFFFFF"/>' +
+'            <circle class="m-shine2" cx="3.6" cy="3.4" r="2" fill="#FFFFFF" opacity="0.85"/>' +
 '          </g>' +
 '        </g>' +
-'        <ellipse class="m-blush m-blush-l" cx="-41" cy="13" rx="10" ry="6" fill="url(#mg-blush-' + uid + ')"/>' +
-'        <ellipse class="m-blush m-blush-r" cx="41" cy="13" rx="10" ry="6" fill="url(#mg-blush-' + uid + ')"/>' +
+'        <ellipse class="m-blush m-blush-l" cx="-44" cy="15" rx="9.5" ry="5.5" fill="url(#mg-blush-' + uid + ')"/>' +
+'        <ellipse class="m-blush m-blush-r" cx="44" cy="15" rx="9.5" ry="5.5" fill="url(#mg-blush-' + uid + ')"/>' +
 '        <g class="m-mouth m-mouth-open">' +
-'          <path d="M-15 12 Q 0 8 15 12 Q 14 28 0 31.5 Q -14 28 -15 12 Z" fill="#2E1065"/>' +
-'          <ellipse cx="0" cy="26.5" rx="8.5" ry="4.4" fill="#F0705F"/>' +
+'          <path d="M-9 16 Q 0 13.5 9 16 Q 8 27.5 0 27.5 Q -8 27.5 -9 16 Z" fill="#2E1065"/>' +
+'          <ellipse cx="0" cy="23.8" rx="5.2" ry="3" fill="#FB7185"/>' +
 '        </g>' +
-'        <path class="m-mouth m-mouth-worried" d="M -9 22 Q 0 15 9 22" stroke="#2E1065" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0"/>' +
+'        <path class="m-mouth m-mouth-worried" d="M -8 23 Q 0 16.5 8 23" stroke="#2E1065" stroke-width="3" fill="none" stroke-linecap="round" opacity="0"/>' +
 '      </g>' +
 '      <g class="m-sparkles">' +
 '        <path class="m-spark m-spark-1" d="M14 30 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#FDE047"/>' +
