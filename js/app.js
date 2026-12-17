@@ -132,9 +132,9 @@
       hero.say(fraseAcak(FRASE_LANDING), { hold: 3600 });
     }, 7000);
     heroWaveTimer = window.setInterval(function () {
-      hero.wave(1500);
+      hero.welcome(2000);
     }, 4600);
-    hero.setState("wave", 1600);
+    hero.setState("welcome", 2400);
   }
 
   function stopLandingAnimasi() {
