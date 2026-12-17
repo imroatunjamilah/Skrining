@@ -10,7 +10,13 @@
       <stop offset="100%" stop-color="#3FBF77"/>
     </linearGradient>
   </defs>
-  <path d="M32 11 C 45 11 53 21 53 34 C 53 49 44 59 32 59 C 20 59 11 49 11 34 C 11 21 19 11 32 11 Z" fill="url(#fb)"/>
+  <!-- lengan: warna solid disamakan dengan gradien badan di titik bahu -->
+  <path d="M15.5 36.5 C 12.5 38.5 10.3 41.3 9.2 44.5" stroke="#B191F8" stroke-width="5.6" fill="none" stroke-linecap="round"/>
+  <path d="M48.5 36.5 C 51.5 38.5 53.7 41.3 54.8 44.5" stroke="#9C75F4" stroke-width="5.6" fill="none" stroke-linecap="round"/>
+  <!-- badan pir dengan dua kaki menyatu -->
+  <path d="M32 11 C 45 11 53 21 53 34 C 53 40 51.8 44.6 49.4 48.2 C 49 52 46.6 54.6 43.4 55.2 C 40.2 55.8 37.4 54.2 36.4 51.6 C 35.6 49.9 28.4 49.9 27.6 51.6 C 26.6 54.2 23.8 55.8 20.6 55.2 C 17.4 54.6 15 52 14.6 48.2 C 12.2 44.6 11 40 11 34 C 11 21 19 11 32 11 Z" fill="url(#fb)"/>
+  <ellipse cx="23" cy="53" rx="2.6" ry="1" fill="#FFFFFF" opacity="0.16"/>
+  <ellipse cx="41" cy="53" rx="2.6" ry="1" fill="#FFFFFF" opacity="0.16"/>
   <path d="M30 12 C 28.5 8 31 4.5 36 2.5" stroke="#9B79EF" stroke-width="2.8" fill="none" stroke-linecap="round"/>
   <path d="M36 2.8 C 37 -0.8 42.5 -2.6 46.5 -0.6 C 45 3.4 40 5.4 36 2.8 Z" fill="url(#fl)"/>
   <path d="M20 25 Q 24 22.5 28 25" stroke="#6D4FC2" stroke-width="1.9" fill="none" stroke-linecap="round"/>

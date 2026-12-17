@@ -40,6 +40,16 @@
 '      <stop offset="72%" stop-color="#9E78F0"/>' +
 '      <stop offset="100%" stop-color="#7F4EE2"/>' +
 '    </radialGradient>' +
+'    <radialGradient id="mg-armL-' + uid + '" gradientUnits="userSpaceOnUse" cx="63" cy="106" r="55">' +
+'      <stop offset="0%" stop-color="#BB9FF9"/>' +
+'      <stop offset="48%" stop-color="#B090F6"/>' +
+'      <stop offset="100%" stop-color="#A581F2"/>' +
+'    </radialGradient>' +
+'    <radialGradient id="mg-armR-' + uid + '" gradientUnits="userSpaceOnUse" cx="157" cy="106" r="55">' +
+'      <stop offset="0%" stop-color="#AB89F4"/>' +
+'      <stop offset="50%" stop-color="#9C76EF"/>' +
+'      <stop offset="100%" stop-color="#8F65E8"/>' +
+'    </radialGradient>' +
 '    <radialGradient id="mg-ao-' + uid + '" gradientUnits="userSpaceOnUse" cx="110" cy="205" r="135">' +
 '      <stop offset="0%" stop-color="#5E35C8" stop-opacity="0.3"/>' +
 '      <stop offset="55%" stop-color="#5E35C8" stop-opacity="0.1"/>' +
@@ -73,32 +83,24 @@
 '  </defs>' +
 '  <g class="m-root">' +
 '    <g class="m-body">' +
-'      <path class="m-blob" d="M110 26 C 155 26 180 60 180 104 C 180 152 149 188 110 188 C 71 188 40 152 40 104 C 40 60 65 26 110 26 Z" fill="url(#mg-body-' + uid + ')"/>' +
-'      <path d="M110 26 C 155 26 180 60 180 104 C 180 152 149 188 110 188 C 71 188 40 152 40 104 C 40 60 65 26 110 26 Z" fill="url(#mg-ao-' + uid + ')"/>' +
+'      <path class="m-blob" d="M110 26 C 155 26 180 60 180 104 C 180 126 172 150 164 164 C 156 178 158 189.5 150 190 C 136 191.4 138 191.8 126 190 C 114 188.2 118 183.8 110 183 C 102 183.8 106 188.2 94 190 C 82 191.8 84 191.4 70 190 C 62 189.5 64 178 56 164 C 48 150 40 126 40 104 C 40 60 65 26 110 26 Z" fill="url(#mg-body-' + uid + ')"/>' +
+'      <path d="M110 26 C 155 26 180 60 180 104 C 180 126 172 150 164 164 C 156 178 158 189.5 150 190 C 136 191.4 138 191.8 126 190 C 114 188.2 118 183.8 110 183 C 102 183.8 106 188.2 94 190 C 82 191.8 84 191.4 70 190 C 62 189.5 64 178 56 164 C 48 150 40 126 40 104 C 40 60 65 26 110 26 Z" fill="url(#mg-ao-' + uid + ')"/>' +
 '      <ellipse class="m-belly" cx="110" cy="151" rx="34" ry="21" fill="url(#mg-belly-' + uid + ')"/>' +
 '      <ellipse cx="166" cy="112" rx="11" ry="62" fill="#F1E8FF" opacity="0.32" filter="url(#mg-soft-' + uid + ')"/>' +
 '      <ellipse cx="88" cy="52" rx="27" ry="15" fill="#FFFFFF" opacity="0.5" transform="rotate(-24 88 52)" filter="url(#mg-soft-' + uid + ')"/>' +
 '      <circle cx="124" cy="44" r="5.5" fill="#FFFFFF" opacity="0.4" filter="url(#mg-soft-' + uid + ')"/>' +
 '      <g class="m-arm m-arm-l">' +
 '        <g class="m-arm-inner">' +
-'          <path d="M63 106 C 52 112 42 122 35 135" stroke="url(#mg-body-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
-'          <circle cx="35" cy="135" r="10.5" fill="url(#mg-body-' + uid + ')"/>' +
-'          <circle cx="40" cy="127" r="4.4" fill="url(#mg-body-' + uid + ')"/>' +
+'          <path d="M63 106 C 52 112 42 122 35 135" stroke="url(#mg-armL-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
 '        </g>' +
 '      </g>' +
 '      <g class="m-arm m-arm-r">' +
 '        <g class="m-arm-inner">' +
-'          <path d="M157 106 C 168 112 178 122 185 135" stroke="url(#mg-body-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
-'          <circle cx="185" cy="135" r="10.5" fill="url(#mg-body-' + uid + ')"/>' +
-'          <circle cx="180" cy="127" r="4.4" fill="url(#mg-body-' + uid + ')"/>' +
+'          <path d="M157 106 C 168 112 178 122 185 135" stroke="url(#mg-armR-' + uid + ')" stroke-width="23" stroke-linecap="round" fill="none"/>' +
 '        </g>' +
 '      </g>' +
-'      <path d="M93 170 C 89 181 87 189 86 194" stroke="url(#mg-body-' + uid + ')" stroke-width="16" stroke-linecap="round" fill="none"/>' +
-'      <path d="M127 170 C 131 181 133 189 134 194" stroke="url(#mg-body-' + uid + ')" stroke-width="16" stroke-linecap="round" fill="none"/>' +
-'      <ellipse cx="84.5" cy="196.5" rx="13" ry="7" fill="url(#mg-body-' + uid + ')"/>' +
-'      <ellipse cx="135.5" cy="196.5" rx="13" ry="7" fill="url(#mg-body-' + uid + ')"/>' +
-'      <ellipse cx="81" cy="194.5" rx="5" ry="2" fill="#FFFFFF" opacity="0.22"/>' +
-'      <ellipse cx="132" cy="194.5" rx="5" ry="2" fill="#FFFFFF" opacity="0.22"/>' +
+'      <ellipse cx="87" cy="186.5" rx="6.5" ry="2.4" fill="#FFFFFF" opacity="0.14"/>' +
+'      <ellipse cx="133" cy="186.5" rx="6.5" ry="2.4" fill="#FFFFFF" opacity="0.14"/>' +
 '      <g class="m-head">' +
 '        <path d="M108 28 C 106 19 110 11 120 6" stroke="#9B79EF" stroke-width="5.5" fill="none" stroke-linecap="round"/>' +
 '        <g class="m-leaf">' +

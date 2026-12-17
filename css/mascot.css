@@ -198,10 +198,11 @@ body[data-screen="selesai"] .mascot-companion {
   transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* poros putaran = bahu masing-masing lengan (koordinat viewBox, presisi) */
-.m-arm-inner { transform-box: view-box; }
-.m-arm-l .m-arm-inner { transform-origin: 63px 106px; }
-.m-arm-r .m-arm-inner { transform-origin: 157px 106px; }
+/* poros putaran = bahu lengan, tepat di ujung awal path masing-masing lengan.
+   Memakai fill-box (bbox geometri path) sehingga poros tidak bergeser oleh
+   viewBox min-y negatif — lengan selalu menempel di badan saat berputar. */
+.m-arm-l .m-arm-inner { transform-origin: 100% 0%; }
+.m-arm-r .m-arm-inner { transform-origin: 0% 0%; }
 
 .is-wave .m-arm-l .m-arm-inner,
 .is-welcome .m-arm-l .m-arm-inner {
